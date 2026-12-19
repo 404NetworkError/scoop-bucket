@@ -1,10 +1,10 @@
 {
-    "version": "1.0.5.0",
+    "version": "1.0.5.1",
     "description": "Multisystem Bootable USB Creator",
     "homepage": "https://yumiusb.com/yumi-exfat/",
     "license": "GPL-2.0-or-later",
-    "url": "https://yumiusb.com/downloads/YUMI/YUMI-exFAT-1.0.5.0.exe#/YUMI.exe",
-    "hash": "af39d143c2afbf03e87c72dca0fb6dacd3727ce279aebb4a3b4463aae5e5628c",
+    "url": "https://yumiusb.com/downloads/YUMI/YUMI-exFAT-1.0.5.1.exe#/YUMI.exe",
+    "hash": "ae141621d4dbdfecdffa64db97ff233d080c1016e84b21e974b78f685e660056",
     "shortcuts": [
         [
             "YUMI.exe",
